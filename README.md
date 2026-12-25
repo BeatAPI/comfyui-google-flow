@@ -32,4 +32,8 @@ A cached output may be reused for unchanged inputs. Change the prompt to request
 
 Run `python -m unittest discover -s tests` for mocked submission and resume tests. No paid rendering is required.
 
+## Video examples
+
+[Veo 3.1 Prompts & Google Flow Video Prompts](https://github.com/BeatAPI/awesome-veo-3-1-prompts) features 220 community video cases, including 40 with creator prompt excerpts.
+
 MIT license.
